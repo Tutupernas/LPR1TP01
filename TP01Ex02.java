@@ -1,0 +1,25 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.lpr1t1;
+import java.util.Scanner;
+
+/*
+ * Exercício 2: Calcular e exibir a área de um quadrado, a partir do valor de sua aresta que será digitado.
+ * Arthur Godoy e Felipe Barretto
+ */
+
+public class TP01Ex02 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double aresta, area;
+
+        System.out.print("Digite o valor da aresta do quadrado: ");
+        aresta = sc.nextDouble();
+
+        area = aresta * aresta;
+
+        System.out.println("A area do quadrado e: " + area);
+    }
+}
